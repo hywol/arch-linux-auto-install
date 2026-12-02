@@ -16,12 +16,12 @@ do
             break
             ;;
         "AMD CPU with Default Kernel")
-            pacstrap -K /mnt base base-devel linux linux-headers linux-firmware intel-ucode dkms wireplumber pipewire-pulse pipewire-alsa pipewire-jack sof-firmware alsa-firmware networkmanager net-tools exfat-utils btrfs-progs limine efibootmgr os-prober nano wget curl git;
+            pacstrap -K /mnt base base-devel linux linux-headers linux-firmware amd-ucode dkms wireplumber pipewire-pulse pipewire-alsa pipewire-jack sof-firmware alsa-firmware networkmanager net-tools exfat-utils btrfs-progs limine efibootmgr os-prober nano wget curl git;
             genfstab -U /mnt >> /mnt/etc/fstab;
             break
             ;;
         "AMD CPU with Zen Kernel")
-            pacstrap -K /mnt base base-devel linux-zen linux-zen-headers linux-firmware intel-ucode dkms wireplumber pipewire-pulse pipewire-alsa pipewire-jack sof-firmware alsa-firmware networkmanager net-tools exfat-utils btrfs-progs limine efibootmgr os-prober nano wget curl git;
+            pacstrap -K /mnt base base-devel linux-zen linux-zen-headers linux-firmware amd-ucode dkms wireplumber pipewire-pulse pipewire-alsa pipewire-jack sof-firmware alsa-firmware networkmanager net-tools exfat-utils btrfs-progs limine efibootmgr os-prober nano wget curl git;
             genfstab -U /mnt >> /mnt/etc/fstab;
             break
             ;;
